@@ -59,7 +59,7 @@ Both are made only from the palette, with film grain on top. Keep the grain, and
 
 ## Not decided yet
 
-- Voice and tone and the "In use" examples in the PDF are drafts. The copy examples and event names are placeholders.
+- Voice and tone and the "In use" example in the PDF are drafts. The copy examples are placeholders.
 - No photography exists yet.
 - The mark has exact geometry but no optical corrections. A designer's eye is welcome here, as long as the construction rules hold.
 
