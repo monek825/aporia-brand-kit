@@ -1,0 +1,10 @@
+:root {
+  --aporia-paper-white: #F7F7F4;
+  --aporia-graphite: #1F1E1C;
+  --aporia-signal-orange: #F04E14;
+  --aporia-deep-orange: #C23D0C;
+  --aporia-instrument-grey: #C9CBCC;
+
+  --aporia-font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --aporia-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}

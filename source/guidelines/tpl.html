@@ -1,0 +1,180 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Aporia Project Brand Guidelines</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,800;1,400&family=IBM+Plex+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+@page{size:297mm 210mm;margin:0}
+:root{--paper:#F7F7F4;--ink:#1F1E1C;--or:#F04E14;--deep:#C23D0C;--grey:#C9CBCC;--mute:#6B6A66}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font:9.5pt/1.5 'Plus Jakarta Sans',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:297mm;height:210mm;position:relative;overflow:hidden;page-break-after:always;padding:16mm 18mm 14mm}
+.pg:last-child{page-break-after:auto}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.025em;line-height:1}
+h2{font-size:30pt;margin-bottom:6mm}h3{font-size:12pt;letter-spacing:-.01em;margin-bottom:2mm}
+p{margin:0 0 2mm;max-width:100mm}
+.mono{font-family:'IBM Plex Mono',monospace}
+.foot{position:absolute;left:18mm;right:18mm;bottom:9mm;display:flex;justify-content:space-between;font:7pt 'IBM Plex Mono',monospace;color:var(--mute);border-top:.3mm solid var(--grey);padding-top:2mm}
+.dark{background:var(--ink);color:var(--paper)}.dark .foot{color:#9b9a95;border-color:#3a3936}
+/* cover */
+.cover{padding:0;display:grid;grid-template-columns:1fr 1fr}
+.cover .g{background:url(grad-leak.jpg) center/cover}
+.cover .t{padding:18mm;display:flex;flex-direction:column;justify-content:space-between}
+.cover h1{font-size:46pt}
+.cover .sub{font:9pt 'IBM Plex Mono',monospace;color:var(--mute)}
+/* logo */
+.logo-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:5mm;height:104mm}
+.tile{display:grid;place-items:center;position:relative}
+.tile small{position:absolute;left:4mm;bottom:3mm;font:7pt 'IBM Plex Mono',monospace;opacity:.7}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:8mm;margin-top:7mm}
+.lock{display:flex;align-items:center;gap:3.2mm;font-size:24pt}
+.lock b{font-weight:800;letter-spacing:-.03em}.lock span{font-weight:400;letter-spacing:-.02em}
+/* colour */
+.sws{display:grid;grid-template-columns:1.5fr 1.5fr 1.5fr 1fr 1fr;gap:4mm}
+.chip{height:72mm;border:.3mm solid var(--grey);padding:4mm;display:flex;flex-direction:column;justify-content:space-between;font-weight:600;font-size:10pt}
+.sw dl{display:grid;grid-template-columns:12mm 1fr;gap:.6mm 2mm;margin:3mm 0 2mm;font:7.5pt 'IBM Plex Mono',monospace}
+.sw dt{color:var(--mute)}.sw dd{margin:0}.sw p{font-size:8pt;color:var(--mute)}
+.ratio{display:flex;height:6mm;margin-top:6mm}
+table{border-collapse:collapse;width:100%;font-size:8.5pt}
+td,th{padding:1.6mm 2mm;border-bottom:.3mm solid var(--grey);text-align:left}
+th{font:7pt 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+td.n{font-family:'IBM Plex Mono',monospace}
+.pair{display:inline-grid;place-items:center;width:10mm;height:6mm;font-weight:800}
+/* gradient */
+.grads{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:6mm;height:150mm}
+.gimg{background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:5mm}
+/* type */
+.spec{display:grid;grid-template-columns:1.4fr 1fr;gap:10mm}
+.big{font-size:96pt;font-weight:800;letter-spacing:-.04em;line-height:.9}
+.scale div{display:grid;grid-template-columns:22mm 1fr;align-items:baseline;border-bottom:.3mm solid var(--grey);padding:1.4mm 0}
+.scale span{font:7pt 'IBM Plex Mono',monospace;color:var(--mute)}
+.glyphs{font-size:15pt;letter-spacing:.02em;line-height:1.35;margin:4mm 0}
+
+.toc{columns:2;column-gap:20mm;font-size:12pt;line-height:2.1;margin-top:4mm}
+.toc span{font:9pt 'IBM Plex Mono',monospace;color:var(--mute);display:inline-block;width:12mm}
+.lead{font-size:20pt;font-weight:600;letter-spacing:-.02em;line-height:1.2;max-width:200mm}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:8mm}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:5mm}
+.box{border:.3mm solid var(--grey);display:grid;place-items:center;position:relative;background:#fff}
+.box small,.cap{font:7pt 'IBM Plex Mono',monospace;color:var(--mute)}
+.box small{position:absolute;left:3mm;bottom:2.5mm}
+.x{position:absolute;top:2.5mm;right:3mm;font:800 10pt 'Plus Jakarta Sans';color:var(--deep)}
+.do,.dont{padding:4mm;border-left:1mm solid var(--ink);background:#fff;margin-bottom:3mm;font-size:9.5pt}
+.dont{border-color:var(--deep);color:var(--mute)}
+.do b,.dont b{display:block;font:7pt 'IBM Plex Mono',monospace;margin-bottom:1mm;color:var(--mute);font-weight:400}
+.mock{position:relative;overflow:hidden}
+</style></head><body>
+<section class="pg cover"><div class="g"></div><div class="t">
+ <img src="aporia-lockup-graphite.svg" style="height:9mm;display:block">
+ <div><h1>Brand<br>guidelines</h1><p style="margin-top:6mm;font-size:11pt;max-width:95mm">Logo, colour, gradients and type for Aporia Project. Version 1.0.</p></div>
+ <div class="sub">December 2026 · Draft for the founding team</div>
+</div></section>
+
+
+<section class="pg"><h2>Contents</h2><div class="toc">
+<div><span>01</span>The idea</div><div><span>02</span>Logo</div><div><span>03</span>Logo spacing and size</div><div><span>04</span>Logo misuse</div>
+<div><span>05</span>Colour</div><div><span>06</span>Colour contrast</div><div><span>07</span>Gradients</div><div><span>08</span>Typography</div>
+<div><span>09</span>Voice and tone</div><div><span>10</span>In use</div></div><div class="foot"><span>Aporia Project · Brand guidelines</span><span>Contents</span></div></section>
+<section class="pg dark"><h2>The idea</h2>
+<p class="lead" style="color:var(--paper)">Aporia (ἀπορία) is Greek for "without a way through": the moment your existing knowledge stops working and you have to genuinely think.</p>
+<div class="three" style="margin-top:12mm">
+<div><h3>a + poros</h3><p>A- means without. Poros means passage, way or means. The word also meant a lack of resources, which is where most real problems start.</p></div>
+<div><h3>Not the answer. The question.</h3><p>The brand celebrates the moment before discovery: when the obvious solution fails, assumptions break, and investigation begins.</p></div>
+<div><h3>What that means in practice</h3><p>Plain, precise, a little unresolved. We show the problem honestly, then the work. We never pretend something is solved when it isn't.</p></div>
+</div><div class="foot"><span>Aporia Project · Brand guidelines</span><span>The idea</span></div></section>
+<section class="pg"><h2>Logo</h2>
+<div class="logo-grid" style="grid-template-columns:1.6fr 1fr 1fr;height:92mm">
+ <div class="tile" style="background:#fff;border:.3mm solid var(--grey)"><img src="aporia-lockup-graphite.svg" style="height:15mm;display:block"><small>Primary lockup · use by default</small></div>
+ <div class="tile" style="background:#fff;border:.3mm solid var(--grey)">{{MARK_K}}<small>Mark only · avatars, favicons, stickers</small></div>
+ <div class="tile dark">{{MARK_W}}<small>Reversed · paper on graphite</small></div>
+</div>
+<div class="three" style="margin-top:6mm;grid-template-columns:1.6fr 1fr 1fr">
+ <div class="tile" style="height:34mm;background:url(grad-leak.jpg) center/cover"><img src="aporia-lockup-paper.svg" style="height:11mm;display:block"><small style="color:#fff">On the gradient · paper only</small></div>
+ <div><h3>Primary lockup</h3><p>Mark plus "aporia project" in lowercase. Use it wherever the name is not already written nearby.</p></div>
+ <div><h3>Mark only</h3><p>When space is square or tiny, or the name is already on the page. Always graphite, paper or, sparingly, Signal orange.</p></div>
+</div><div class="foot"><span>Aporia Project · Brand guidelines</span><span>Logo</span></div></section>
+<section class="pg"><h2>Logo spacing and size</h2>
+<div style="display:grid;grid-template-columns:1.5fr 1fr;gap:12mm">
+<div class="box" style="height:100mm"><div style="position:relative;padding:14mm;outline:.3mm dashed var(--or)"><img src="aporia-lockup-graphite.svg" style="height:16mm;display:block"><span class="cap" style="position:absolute;top:3mm;left:3mm;color:var(--or)">clear space = ½ mark height</span></div><small>Dashed line: minimum clear space</small></div>
+<div><h3>Spacing rule</h3><p>Built on the letter stem of Plus Jakarta Sans SemiBold (0.113 × font size).</p>
+<table style="margin:3mm 0 6mm"><tbody>
+<tr><td>Mark height</td><td class="n">0.8 × font size</td></tr>
+<tr><td>Mark bottom</td><td class="n">on the baseline</td></tr>
+<tr><td>Gap after mark</td><td class="n">1.5 stems = 0.17 × font size</td></tr>
+<tr><td>Text</td><td class="n">SemiBold 600, tracking −0.04em</td></tr>
+<tr><td>Clear space</td><td class="n">½ mark height, all sides</td></tr></tbody></table>
+<h3>Minimum size</h3><table><tbody>
+<tr><td>Lockup</td><td class="n">120 px wide · 30 mm print</td></tr>
+<tr><td>Mark only</td><td class="n">16 px · 6 mm print</td></tr></tbody></table>
+<p style="margin-top:4mm">Use the supplied files. Never retype the name next to the mark.</p></div></div><div class="foot"><span>Aporia Project · Brand guidelines</span><span>Logo spacing and size</span></div></section>
+<section class="pg"><h2>Logo misuse</h2><div class="four"><div class="box" style="height:52mm;overflow:hidden"><img src="aporia-lockup-graphite.svg" style="height:7mm;transform:scaleX(1.5)"><span class="x">✕</span><small>Stretched</small></div><div class="box" style="height:52mm;overflow:hidden"><img src="aporia-lockup-graphite.svg" style="height:7mm;transform:rotate(-12deg)"><span class="x">✕</span><small>Rotated</small></div><div class="box" style="height:52mm;overflow:hidden"><img src="aporia-lockup-graphite.svg" style="height:7mm;filter:invert(48%) sepia(90%) saturate(2000%) hue-rotate(190deg)"><span class="x">✕</span><small>Recoloured</small></div><div class="box" style="height:52mm;overflow:hidden"><img src="aporia-lockup-graphite.svg" style="height:7mm;filter:drop-shadow(1.2mm 1.2mm 0 var(--or))"><span class="x">✕</span><small>Effects added</small></div><div class="box" style="height:52mm;overflow:hidden"><div style="display:flex;align-items:center;gap:2mm;font:italic 400 15pt Georgia,serif">{{MARK_SK}}Aporia Project</div><span class="x">✕</span><small>Retyped name</small></div><div class="box" style="height:52mm;overflow:hidden"><div style="display:flex;align-items:center;gap:0;font:600 15pt 'Plus Jakarta Sans';letter-spacing:-.04em">{{MARK_SK}}aporia project</div><span class="x">✕</span><small>Too tight</small></div><div class="box" style="height:52mm;overflow:hidden"><div style="background:repeating-linear-gradient(45deg,#F04E14 0 3mm,#C9CBCC 3mm 6mm);padding:4mm"><img src="aporia-lockup-graphite.svg" style="height:7mm;display:block"></div><span class="x">✕</span><small>Busy background</small></div><div class="box" style="height:52mm;overflow:hidden"><div style="background:var(--or);padding:5mm"><img src="aporia-lockup-graphite.svg" style="height:7mm;display:block;filter:brightness(0) saturate(100%) invert(33%) sepia(85%) saturate(2200%) hue-rotate(5deg)"></div><span class="x">✕</span><small>Orange on orange</small></div></div><p style="margin-top:6mm;max-width:none">If a layout makes you want to change the logo, change the layout instead.</p><div class="foot"><span>Aporia Project · Brand guidelines</span><span>Logo misuse</span></div></section>
+<section class="pg"><h2>Colour</h2>
+ <div class="sws">{{SW}}</div>
+ <div class="ratio"><div style="flex:60;background:var(--paper);border:.3mm solid var(--grey)"></div><div style="flex:25;background:var(--ink)"></div><div style="flex:10;background:var(--or)"></div><div style="flex:5;background:var(--grey)"></div></div>
+ <p class="mono" style="font-size:7pt;color:var(--mute);margin-top:2mm;max-width:none">Proportion of use: 60 paper · 25 graphite · 10 orange · 5 grey. CMYK values are straight conversions; confirm with your printer before a print run.</p>
+ <div class="foot"><span>Aporia Project · Brand guidelines</span><span>Colour</span></div></section>
+
+
+<section class="pg"><h2>Colour contrast</h2>
+ <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:12mm">
+  <table><thead><tr><th></th><th>Pair</th><th>Ratio</th><th>Use for</th></tr></thead><tbody>{{CT}}</tbody></table>
+  <div><h3>Rules</h3><p>Body text needs 4.5 : 1 and large text or graphics need 3 : 1 (WCAG 2.2).</p><p>Signal orange on paper is below 4.5 : 1. Use it for figures, rules and large headlines; use Deep orange for links and small orange text.</p><p>Graphite on Signal orange passes for all text, so orange panels carry dark type, not white.</p></div>
+ </div>
+ <div class="foot"><span>Aporia Project · Brand guidelines</span><span>Colour contrast</span></div></section>
+
+
+<section class="pg dark"><h2>Gradients</h2>
+ <div class="grads">
+  <div class="gimg" style="background-image:url(grad-leak.jpg)"><span class="mono" style="font-size:7pt">Streak · primary</span></div>
+  <div class="gimg" style="background-image:url(grad-mesh.jpg)"><span class="mono" style="font-size:7pt">Glow · secondary</span></div>
+  <div><h3>Made from the palette only</h3><p>Both gradients use Signal orange, Deep orange, Graphite and Instrument grey, with film grain on top. The grain is part of the look: never export them smooth.</p>
+   <h3 style="margin-top:6mm">Where they go</h3><p>Covers, slide backgrounds, social posts, event posters, the website hero. One gradient per layout, behind type or the mark in paper white.</p>
+   <h3 style="margin-top:6mm">Where they don't</h3><p>Behind body text, inside charts or data, or as a fill for the logo.</p>
+   <p class="mono" style="font-size:7pt;margin-top:6mm;color:#9b9a95">Generated with the grain-gradients tool, recipes "leak" and "mesh", seed 7, tiles 1 and 11. Same settings give the same image.</p></div>
+ </div>
+ <div class="foot"><span>Aporia Project · Brand guidelines</span><span>Gradients</span></div></section>
+
+
+<section class="pg"><h2>Typography</h2>
+ <div class="spec">
+  <div><div class="big">Aa</div>
+   <h3 style="font-size:20pt;margin-top:4mm">Plus Jakarta Sans</h3>
+   <p>Primary typeface, for headlines and body text. Open and slightly humanist, designed in Jakarta. Free on Google Fonts, covers English and Indonesian.</p>
+   <div class="glyphs">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 ?!&amp;@ αβπ∑</div>
+   <p class="mono" style="font-size:7.5pt;color:var(--mute)">Weights: ExtraBold 800 headlines · SemiBold 600 subheads · Regular 400 text</p></div>
+  <div><div class="scale">
+   <div><span>Display 800</span><b style="font-size:34pt;letter-spacing:-.03em">Ask again</b></div>
+   <div><span>H1 800</span><b style="font-size:22pt;letter-spacing:-.02em">Without a way through</b></div>
+   <div><span>H2 600</span><b style="font-size:14pt;font-weight:600">When the answer fails</b></div>
+   <div><span>Body 400</span><span style="font:400 9.5pt/1.5 'Plus Jakarta Sans';color:var(--ink)">Aporia is the moment you see the limits of what you know, and start to look properly.</span></div>
+   <div><span>Mono 400</span><span class="mono" style="font-size:9pt;color:var(--ink)">F = P × A · fig. 3 · 0.874 mm</span></div>
+  </div>
+  <h3 style="margin-top:7mm">IBM Plex Mono</h3><p>Support typeface, for labels, figures, data, equations and captions. Never for headlines.</p>
+  <p class="mono" style="font-size:7.5pt;color:var(--mute)">fonts.google.com/specimen/Plus+Jakarta+Sans<br>fonts.google.com/specimen/IBM+Plex+Mono</p></div>
+ </div>
+ <div class="foot"><span>Aporia Project · Brand guidelines</span><span>Typography</span></div></section>
+
+
+<section class="pg"><h2>Voice and tone</h2>
+<div style="display:grid;grid-template-columns:1fr 1.5fr;gap:12mm">
+<div><h3>We sound</h3>
+<p><b>Curious, not clever.</b> We ask real questions and admit what we don't know.</p>
+<p><b>Precise, not academic.</b> Exact numbers and plain words. No jargon to sound smart.</p>
+<p><b>Direct, not hyped.</b> We say what happened. No "revolutionary", no "game-changing".</p>
+<p><b>Generous.</b> We explain how, so the next person can try it.</p>
+<h3 style="margin-top:6mm">Tone shifts, voice doesn't</h3><p>Social posts can be playful. Project write-ups are careful and measured. Both stay curious and exact.</p></div>
+<div>
+<div class="do"><b>ON BRAND</b>We tried to make the pipe hold more pressure without adding material. Three designs failed. Here's what the fourth did differently.</div>
+<div class="dont"><b>OFF BRAND</b>Our revolutionary team is disrupting engineering with game-changing innovation!</div>
+<div class="do"><b>ON BRAND</b>We don't know yet. That's the point of this week's session.</div>
+<div class="dont"><b>OFF BRAND</b>Unlock your potential and become a future leader in STEM.</div>
+<div class="do"><b>ON BRAND</b>Load at failure: 412 N. Expected: 600 N. We're working out why.</div>
+</div></div><div class="foot"><span>Aporia Project · Brand guidelines</span><span>Voice and tone</span></div></section>
+<section class="pg"><h2>In use</h2>
+<div style="display:grid;grid-template-columns:72mm 1fr 54mm;gap:6mm;align-items:start">
+<div><div class="mock" style="width:72mm;height:72mm;background:url(grad-leak.jpg) center/cover;padding:6mm;display:flex;flex-direction:column;justify-content:space-between">
+<img src="aporia-lockup-paper.svg" style="height:4.5mm;align-self:flex-start"><div style="color:var(--paper);font-weight:800;font-size:19pt;letter-spacing:-.03em;line-height:1.02">What can't you answer yet?</div></div><p class="cap" style="margin-top:2mm">Instagram post, 1:1</p></div>
+<div><div class="mock" style="height:72mm;background:var(--paper);border:.3mm solid var(--grey);padding:7mm;display:flex;flex-direction:column;justify-content:space-between">
+<img src="aporia-lockup-graphite.svg" style="height:4mm;align-self:flex-start"><div><div class="mono" style="font-size:7pt;color:var(--deep)">[Project name] · [date]</div><div style="font-weight:800;font-size:22pt;letter-spacing:-.03em;line-height:1.02;margin-top:2mm">Why the fourth pipe didn't burst</div></div>
+<div style="height:1mm;background:var(--or);width:30mm"></div></div><p class="cap" style="margin-top:2mm">Presentation title slide, 16:9</p></div>
+<div><div class="mock" style="height:76mm;background:var(--ink);color:var(--paper);padding:5mm;display:flex;flex-direction:column;justify-content:space-between">
+<div style="height:26mm;margin:-5mm -5mm 0;background:url(grad-mesh.jpg) center/cover"></div><div style="font-weight:800;font-size:15pt;letter-spacing:-.03em;line-height:1.05">Problem night</div><div class="mono" style="font-size:6.5pt;color:#9b9a95">[Date] · [Place]<br>Bring a problem you can't solve.</div>{{MARK_S}}</div><p class="cap" style="margin-top:2mm">Event poster, A-series</p></div>
+</div><p class="cap" style="margin-top:5mm">Example layouts. Bracketed text and event names are placeholders.</p><div class="foot"><span>Aporia Project · Brand guidelines</span><span>In use</span></div></section>
+</body></html>
