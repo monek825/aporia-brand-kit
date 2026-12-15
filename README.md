@@ -16,7 +16,7 @@ Logo, colours, type and gradients for Aporia Project, a student STEM community. 
 | Folder | What's in it |
 |---|---|
 | `guidelines/` | Brand book (all in one, 14 pages), one-page sheet, guidelines alone |
-| `social/` | Profile pictures, 1080×1080, safe for circle crops (graphite, orange, paper) |
+| `social/` | Profile pictures, 1080×1080, safe for circle crops: graphite, orange, paper, plus 8 glow-gradient versions (`aporia-pfp-glow-1..8`). Plain glow backgrounds without the logo in `social/glow/` |
 | `logo/svg/` | Lockup (graphite, paper) and mark (graphite, paper, orange). The lockup text is outlined. |
 | `logo/png/` | The same files as transparent PNGs: lockup 2400 px wide, mark 1600 px wide |
 | `colour/` | `tokens.json` and `tokens.css` |
