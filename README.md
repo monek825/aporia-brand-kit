@@ -1,6 +1,6 @@
 # Aporia Project brand kit
 
-Logo, colours, type and gradients for Aporia Project, a student STEM community. Start with `guidelines/Aporia-Brand-Guidelines.pdf`. Everything below is what the PDF is built from.
+Logo, colours, type and gradients for Aporia Project, a student STEM community. Need it fast? `guidelines/Aporia-Brand-Sheet.pdf` is everything on one page. The full rules are in `guidelines/Aporia-Brand-Guidelines.pdf`. Everything below is what the PDF is built from.
 
 ## What is fixed and what is yours
 
@@ -15,7 +15,8 @@ Logo, colours, type and gradients for Aporia Project, a student STEM community. 
 
 | Folder | What's in it |
 |---|---|
-| `guidelines/` | The brand guidelines PDF (12 pages) |
+| `guidelines/` | One-page brand sheet + full brand guidelines PDF (12 pages) |
+| `social/` | Profile pictures, 1080×1080, safe for circle crops (graphite, orange, paper) |
 | `logo/svg/` | Lockup (graphite, paper) and mark (graphite, paper, orange). The lockup text is outlined. |
 | `logo/png/` | The same files as transparent PNGs: lockup 2400 px wide, mark 1600 px wide |
 | `colour/` | `tokens.json` and `tokens.css` |
